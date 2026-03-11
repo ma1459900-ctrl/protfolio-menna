@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+    font-family: 'Segoe UI', 'JetBrains Mono', 'Fira Code', monospace;
+    padding: 20px;
+}
+
+.typing-container {
+    display: flex;
+    align-items: center;
+    font-size: clamp(1.25rem, 4vw, 2rem);
+    font-weight: 500;
+    color: #f0f6fc;
+    line-height: 1.6;
+}
+
+#typed-text {
+    color: #f0f6fc;
+}
+
+.cursor {
+    display: inline-block;
+    width: 4px;
+    min-height: 1.1em;
+    background: #58a6ff;
+    margin-left: 2px;
+    animation: blink 0.7s step-end infinite;
+    vertical-align: text-bottom;
+}
+
+.cursor.hidden {
+    visibility: hidden;
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+    51%, 100% {
+        opacity: 0;
+    }
+}

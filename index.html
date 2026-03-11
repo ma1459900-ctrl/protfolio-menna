@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Developer | Portfolio</title>
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">&lt;Dev /&gt;</a>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <span class="theme-icon sun"><i class="fas fa-sun"></i></span>
+                    <span class="theme-icon moon"><i class="fas fa-moon"></i></span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+                <li><a href="#feedback" class="nav-link">Feedback</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <h1 class="hero-name animate-fade-in-up">Menna Hassan Ibrahim</h1>
+                <h2 class="hero-title animate-fade-in-up">Full Stack Developer</h2>
+                <div class="typing-wrapper animate-fade-in-up">
+                    <p class="hero-intro">
+                        <span id="typed-text"></span>
+                        <span class="typing-cursor" id="typing-cursor"></span>
+                    </p>
+                </div>
+                <div class="hero-buttons animate-fade-in-up">
+                    <a href="#" class="btn btn-primary">Download CV</a>
+                    <a href="#projects" class="btn btn-secondary">My Projects</a>
+                </div>
+            </div>
+            <div class="hero-right animate-slide-in-right">
+                <div class="hero-image-wrapper">
+                    <img src="img/WhatsApp Image 2026-03-10 at 12.08.00 PM.jpeg" alt="Profile" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">About Me</h2>
+            <div class="about-content scroll-reveal">
+                <p class="about-para slide-from-left">My journey into full stack development began with curiosity and a desire to understand how the web works beneath the surface.</p>
+                <p class="about-para slide-from-right">Over the years, I've evolved from writing my first HTML page to architecting complete applications that serve thousands of users. I thrive at the intersection of design and logic, where every pixel and every database query matters.</p>
+                <p class="about-para slide-from-left">What drives me is the satisfaction of solving complex problems with elegant solutions—code that is not just functional, but maintainable and scalable. Whether I'm optimizing a React component or designing a REST API, I bring the same dedication: craft software that makes a real impact.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Education</h2>
+            <div class="education-timeline">
+                <div class="education-card scroll-reveal">
+                    <div class="education-year">2020</div>
+                    <h3>University of Technology</h3>
+                    <p class="education-field">Bachelor of Science in Computer Science</p>
+                    <p class="education-desc">Focused on software engineering, algorithms, and system design. Completed capstone project on distributed systems.</p>
+                </div>
+                <div class="education-card scroll-reveal">
+                    <div class="education-year">2016</div>
+                    <h3>Tech Institute</h3>
+                    <p class="education-field">Diploma in Web Development</p>
+                    <p class="education-desc">Fundamentals of web technologies including HTML, CSS, JavaScript, and introductory backend concepts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Experience</h2>
+            <div class="experience-grid">
+                <div class="experience-card scroll-reveal">
+                    <h3>E-Commerce Platform</h3>
+                    <p class="tech-stack">React, Node.js, MongoDB, AWS</p>
+                    <p class="exp-desc">Built a scalable e-commerce solution handling 10K+ daily transactions with real-time inventory and payment integration.</p>
+                    <span class="exp-role">Full Stack Developer</span>
+                </div>
+                <div class="experience-card scroll-reveal">
+                    <h3>Health Management App</h3>
+                    <p class="tech-stack">Vue.js, Python, PostgreSQL, Docker</p>
+                    <p class="exp-desc">Developed a HIPAA-compliant healthcare dashboard for patient records and appointment scheduling.</p>
+                    <span class="exp-role">Senior Full Stack Developer</span>
+                </div>
+                <div class="experience-card scroll-reveal">
+                    <h3>Fintech Dashboard</h3>
+                    <p class="tech-stack">React, TypeScript, Node.js, Redis</p>
+                    <p class="exp-desc">Created real-time analytics dashboard for financial data visualization and reporting with WebSocket integration.</p>
+                    <span class="exp-role">Frontend Lead</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-sitemap skill-icon"></i>
+                    <h4>Data Structures</h4>
+                    <p>Efficient algorithms & structure implementation</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-cube skill-icon"></i>
+                    <h4>OOP</h4>
+                    <p>Object-oriented design patterns</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-database skill-icon"></i>
+                    <h4>MySQL</h4>
+                    <p>Relational database design & optimization</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fab fa-bootstrap skill-icon"></i>
+                    <h4>Bootstrap</h4>
+                    <p>Responsive UI frameworks</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fab fa-react skill-icon"></i>
+                    <h4>React</h4>
+                    <p>Modern UI component architecture</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fab fa-js-square skill-icon"></i>
+                    <h4>JavaScript</h4>
+                    <p>Frontend & backend scripting</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-table skill-icon"></i>
+                    <h4>Microsoft Excel</h4>
+                    <p>Data analysis & automation</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-code skill-icon"></i>
+                    <h4>Programming</h4>
+                    <p>Multi-language proficiency</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fab fa-python skill-icon"></i>
+                    <h4>Python</h4>
+                    <p>Backend & data science</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-copyright skill-icon"></i>
+                    <h4>C++</h4>
+                    <p>System-level programming</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h4>HTML</h4>
+                    <p>Semantic markup & accessibility</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <h4>CSS</h4>
+                    <p>Styling & responsive design</p>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <i class="fas fa-chart-line skill-icon"></i>
+                    <h4>Data Analysis</h4>
+                    <p>Statistics & visualization</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="Project 1">
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management App</h3>
+                        <p class="project-tools">React, Node.js, MongoDB</p>
+                        <a href="https://github.com" target="_blank" class="btn btn-github"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" alt="Project 2">
+                    </div>
+                    <div class="project-content">
+                        <h3>Blog Platform</h3>
+                        <p class="project-tools">Vue.js, Express, PostgreSQL</p>
+                        <a href="https://github.com" target="_blank" class="btn btn-github"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card scroll-reveal">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&h=400&fit=crop" alt="Project 3">
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather Dashboard</h3>
+                        <p class="project-tools">JavaScript, OpenWeather API</p>
+                        <a href="https://github.com" target="_blank" class="btn btn-github"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section certificates">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Certificates</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card scroll-reveal">
+                    <div class="certificate-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Full Stack Web Development</h3>
+                    <p>Comprehensive certification covering React, Node.js, and MongoDB.</p>
+                    <a href="#" target="_blank" class="btn btn-certificate"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="certificate-card scroll-reveal">
+                    <div class="certificate-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Web development diploma</h3>
+                    <p>Mastered algorithms, data structures, and problem-solving in JavaScript.</p>
+                    <a href="img/WhatsApp Image 2026-03-10 at 1.11.18 PM.jpeg" target="_blank" class="btn btn-certificate"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="certificate-card scroll-reveal">
+                    <div class="certificate-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Microsoft</h3>
+                    <p>Database design, queries, and data analysis using SQL.</p>
+                    <a href="img/WhatsApp Image 2026-03-11 at 12.00.15 AM.jpeg" target="_blank" class="btn btn-certificate"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                    <a href="img/WhatsApp Image 2026-03-11 at 12.00.27 AM.jpeg" target="_blank" class="btn btn-certificate"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                    <a href="img/WhatsApp Image 2026-03-11 at 12.00.42 AM.jpeg" target="_blank" class="btn btn-certificate"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+                <div class="certificate-card scroll-reveal">
+                    <div class="certificate-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React - The Complete Guide</h3>
+                    <p>Modern React development with hooks, Redux, and advanced patterns.</p>
+                    <a href="#" target="_blank" class="btn btn-certificate"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="section feedback">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">What People Say</h2>
+            <div class="feedback-carousel">
+                <button class="carousel-btn prev" id="prevBtn" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+                <div class="feedback-wrapper">
+                    <div class="feedback-slides">
+                        <div class="feedback-card active">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Client">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p>"Outstanding work! Delivered our project ahead of schedule with exceptional code quality and attention to detail."</p>
+                            <span class="feedback-name">— Sarah Johnson, CTO</span>
+                        </div>
+                        <div class="feedback-card">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Client">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p>"A true professional. The architecture decisions and clean code made our maintenance a breeze. Highly recommend!"</p>
+                            <span class="feedback-name">— Michael Chen, Product Manager</span>
+                        </div>
+                        <div class="feedback-card">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Client">
+                            <div class="stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>"Collaborative and skilled. Great at understanding requirements and turning them into elegant solutions."</p>
+                            <span class="feedback-name">— Emma Davis, Startup Founder</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Services</h2>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <i class="fas fa-globe service-icon"></i>
+                    <h3>Web Development</h3>
+                    <p>Full-stack web applications from concept to deployment</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <i class="fas fa-desktop service-icon"></i>
+                    <h3>Frontend Development</h3>
+                    <p>Responsive, accessible UIs with modern frameworks</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <i class="fas fa-server service-icon"></i>
+                    <h3>Backend Development</h3>
+                    <p>APIs, databases, and server-side logic</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <i class="fas fa-palette service-icon"></i>
+                    <h3>Website UI Design</h3>
+                    <p>Clean, user-centered interface design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info scroll-reveal">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+201030338546">Phone</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:ma1459900@gmail.com">Email</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <span class="contact-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/menna-hassan-ibrahim-b9b05937a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Linked In</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span class="contact-label">Address</span>
+                            <span>Al-Sharqia, El-Husseiniya, Egypt</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form scroll-reveal" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Your message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#certificates">Certificates</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/menna-hassan-ibrahim-b9b05937a" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://codepen.io" target="_blank" aria-label="CodePen"><i class="fab fa-codepen"></i></a>
+                </div>
+            </div>
+            <p class="footer-copyright">&copy; 2025 Full Stack Developer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
